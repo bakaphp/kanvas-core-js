@@ -10,9 +10,6 @@
 
 // console.log({ isNode });
 
-const isReactNative = typeof navigator !== "undefined" &&
-    navigator.product === "ReactNative";
-
 /**
  * Checks if a string is a URL (has protocol)
  */

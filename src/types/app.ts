@@ -1,5 +1,5 @@
 import { ApolloClient } from "@apollo/client";
-import { Axios, AxiosInstance } from "axios";
+import type { AxiosInstance } from "axios";
 
 type AsyncResponse<T = any> = T | Promise<T>;
 
@@ -13,7 +13,7 @@ export interface CreateClientOptions {
   headers?: HeaderConstructor;
   credentials?: "same-origin" | "omit" | "include";
   axios?: {
-    interceptors: Axios["interceptors"];
+    interceptors: AxiosInstance["interceptors"];
   };
 }
 
