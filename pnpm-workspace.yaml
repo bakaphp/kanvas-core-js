@@ -11,3 +11,10 @@ overrides:
   minimatch@>=9.0.0 <9.0.7: '>=9.0.7'
   picomatch@>=4.0.0 <4.0.4: '>=4.0.4'
   rollup@>=4.0.0 <4.59.0: '>=4.59.0'
+patchedDependencies:
+  tsup@9.0.0: patches/tsup@9.0.0.patch
+# TypeScript 7 ships no JS compiler API; tsup needs it for .d.ts builds.
+packageExtensions:
+  tsup@9:
+    dependencies:
+      '@typescript/typescript6': ^6.0.2

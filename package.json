@@ -117,12 +117,12 @@
     }
   },
   "dependencies": {
-    "@apollo/client": "^4.3.8",
-    "axios": "^1.21.1",
+    "@apollo/client": "^4.3.9",
+    "axios": "^1.22.0",
     "tsup": "^9.0.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2"
+    "@types/node": "^26.6.12"
   }
 }

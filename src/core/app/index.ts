@@ -3,7 +3,7 @@ import {
   CreateHeaders,
   CreateMemoryCache,
   CreateUrl,
-} from "setup/apollo";
+} from "@/setup/apollo";
 
 import {
   Client,
